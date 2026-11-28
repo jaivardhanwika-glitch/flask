@@ -81,7 +81,7 @@ def product_details(id):
         ), 404
 
     return render_template("product.html", product=product, message=None)
-
+#this is programme comment
 
 @app.route("/order/<int:id>", methods=["GET", "POST"])
 def order(id):
